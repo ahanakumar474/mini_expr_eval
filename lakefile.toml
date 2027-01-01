@@ -1,0 +1,10 @@
+name = "mini_expr_eval"
+version = "0.1.0"
+defaultTargets = ["mini_expr_eval"]
+
+[[lean_lib]]
+name = "MiniExprEval"
+
+[[lean_exe]]
+name = "mini_expr_eval"
+root = "Main"
